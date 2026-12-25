@@ -1,6 +1,6 @@
 <div align="center">
 <h1>AEGIS-SWARM</h1>
-
+ 
 ### The AI That Refuses to Trust Its First Answer.
 
 ## One Image. Four Independent Minds. One Trusted Decision.
