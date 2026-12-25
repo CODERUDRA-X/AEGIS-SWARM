@@ -107,6 +107,9 @@ Every recommendation is debated, challenged, and checked against independent MCP
 > Mobile browsers may have layout limitations.
 > Open on laptop/PC for full experience.
 
+> [!TIP]
+> 🧪 **No test image handy?** Grab ready-to-use crowd & emergency scenarios from [**`test_images/`**](https://github.com/CODERUDRA-X/AEGIS-SWARM/tree/main/test_images) (13+ samples including `stairway_congestion_01.jpg` & `magh.jpg`) and drop them into the dashboard.
+> 
 ---
 
 ## 🎥 The Command Center in Action
